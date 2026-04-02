@@ -1,0 +1,28 @@
+.navbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 40px; background: #1f3864; color: white;
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+.logo { color: white; font-size: 1.4rem; font-weight: 800; text-decoration: none; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.95rem; transition: color 0.2s; }
+.nav-links a:hover { color: white; }
+.nav-actions { display: flex; align-items: center; gap: 16px; }
+.cart-btn { position: relative; color: white; text-decoration: none; font-size: 0.95rem; }
+.badge {
+  position: absolute; top: -8px; right: -10px;
+  background: #e74c3c; color: white; border-radius: 50%;
+  width: 18px; height: 18px; font-size: 0.7rem;
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+.user-menu { display: flex; align-items: center; gap: 12px; }
+.user-menu span { font-size: 0.9rem; color: rgba(255,255,255,0.85); }
+.btn-logout { background: transparent; border: 1px solid rgba(255,255,255,0.5);
+  color: white; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+.btn-logout:hover { background: rgba(255,255,255,0.1); }
+.auth-links { display: flex; gap: 10px; }
+.btn-login { color: white; text-decoration: none; padding: 6px 16px;
+  border: 1px solid rgba(255,255,255,0.5); border-radius: 6px; font-size: 0.85rem; }
+.btn-register { background: #2e5bab; color: white; text-decoration: none;
+  padding: 6px 16px; border-radius: 6px; font-size: 0.85rem; font-weight: 600; }

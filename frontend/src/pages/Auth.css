@@ -1,0 +1,13 @@
+.auth-page { min-height: 80vh; display: flex; align-items: center; justify-content: center; background: #f0f4f8; padding: 24px; }
+.auth-card { background: white; border-radius: 16px; padding: 40px; width: 100%; max-width: 420px; box-shadow: 0 4px 24px rgba(0,0,0,0.1); }
+.auth-card h2 { font-size: 1.6rem; color: #1f3864; margin-bottom: 6px; }
+.auth-card > p { color: #777; margin-bottom: 28px; font-size: 0.95rem; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+.field label { font-size: 0.85rem; font-weight: 600; color: #444; }
+.field input { padding: 11px 14px; border: 1.5px solid #dde3f0; border-radius: 8px; font-size: 0.95rem; outline: none; }
+.field input:focus { border-color: #2e5bab; }
+.btn-auth { width: 100%; padding: 13px; background: linear-gradient(135deg, #1f3864, #2e5bab); color: white; border: none; border-radius: 10px; font-size: 1rem; font-weight: 700; cursor: pointer; margin-top: 6px; }
+.btn-auth:hover { opacity: 0.9; }
+.btn-auth:disabled { opacity: 0.6; cursor: not-allowed; }
+.auth-switch { text-align: center; margin-top: 20px; font-size: 0.9rem; color: #777; }
+.auth-switch a { color: #2e5bab; font-weight: 600; text-decoration: none; }
